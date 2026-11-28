@@ -31,8 +31,8 @@ function onBandImgError() {
         <article class="card home-card home-card--systeme">
           <h3>Règles limpides</h3>
           <p>
-            Attribut + compétence en dés, difficultés lisibles, résultats qui poussent la narration :
-            réussite, bonus, ou échec chargé.
+            Attribut + compétence en d8 : 7-8 réussit, 1 échoue, et la majorité tranche, de
+            l’échec catastrophique à la réussite triomphante.
           </p>
           <RouterLink to="/systeme" class="home-link home-link--systeme">Lire les règles</RouterLink>
         </article>
