@@ -17,14 +17,22 @@ import heroIllustration from '../assets/images/index_survie.jpg'
 
     <div class="container combat-main">
       <section aria-labelledby="tour-title">
-        <h2 id="tour-title">Structure d’un tour</h2>
+        <h2 id="tour-title">Structure d’un combat</h2>
         <ul class="combat-list">
           <li>
-            <strong>Court déplacement</strong> + <strong>2 tirs</strong> (chacun envoie plusieurs
-            salves)
+            Le MJ décide qui commence à jouer entre les joueurs et leurs opposants.
           </li>
           <li>
-            <strong>Long déplacement</strong> en dépensant le tour pour se repositionner radicalement.
+            A leur tour, les joueurs décident qui jouent entre eux.
+          </li>
+          <li>
+            Celui désigné peut se servir d'une arme et de son profil A ou B pour se déplacer et attaquer. Puis il désigne le joueur qui va jouer après lui.
+          </li>
+          <li>
+            Le MJ peut trancher l'ordre de jeu et faire joueur les opposants à tout moment ou par un lancer de dé entre chaque joueur. Il décide aussi quand les joueurs reprennent la main.
+          </li>
+          <li>
+            Enfin, lorsque tous les joueurs et tous les opposants ont joué, on repart pour un nouveau tour jusqu'à ce que tous les joueurs et tous les opposants soient hors combat.
           </li>
         </ul>
       </section>
@@ -69,164 +77,15 @@ import heroIllustration from '../assets/images/index_survie.jpg'
               </tr>
             </thead>
             <tbody>
-              <tr><td>Courte</td><td>0 à 5</td></tr>
-              <tr><td>Moyenne</td><td>5 à 15</td></tr>
-              <tr><td>Longue</td><td>15 à 30</td></tr>
-              <tr><td>Très longue</td><td>30 à 50</td></tr>
+              <tr><td>Courte</td><td>0 à 3</td></tr>
+              <tr><td>Moyenne</td><td>7</td></tr>
+              <tr><td>Longue</td><td>10</td></tr>
+              <tr><td>Très longue</td><td>14</td></tr>
             </tbody>
           </table>
         </div>
       </section>
-
-      <section id="armes" aria-labelledby="armes-title">
-        <h2 id="armes-title">Armes</h2>
-        <p>Maximum <strong>2 armes</strong> portées par personnage.</p>
-
-        <h3>Armes légères</h3>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Arme</th>
-                <th>Dégâts</th>
-                <th>Type</th>
-                <th>Portée</th>
-                <th>Bonus</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Pistolet laser</td>
-                <td>1d4 + 1d4</td>
-                <td>Thermique</td>
-                <td>Courte</td>
-                <td>Deux tirs rapides</td>
-              </tr>
-              <tr>
-                <td>Pistolet plasma</td>
-                <td>1d6</td>
-                <td>Électrique</td>
-                <td>Courte</td>
-                <td>+1 dégât contre boucliers</td>
-              </tr>
-              <tr>
-                <td>Pistolet cinétique</td>
-                <td>1d6</td>
-                <td>Cinétique</td>
-                <td>Courte</td>
-                <td>Repousse d’1 case</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h3>Armes d’assaut</h3>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Arme</th>
-                <th>Dégâts</th>
-                <th>Type</th>
-                <th>Portée</th>
-                <th>Bonus</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Fusil laser</td>
-                <td>1d8</td>
-                <td>Thermique</td>
-                <td>Moyenne</td>
-                <td>Polyvalent</td>
-              </tr>
-              <tr>
-                <td>Fusil à impulsions</td>
-                <td>1d6</td>
-                <td>Électrique</td>
-                <td>Moyenne</td>
-                <td>+1 contre boucliers</td>
-              </tr>
-              <tr>
-                <td>Fusil corrosif</td>
-                <td>1d6</td>
-                <td>Corrosif</td>
-                <td>Moyenne</td>
-                <td>Réduction d’armure cumulable</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h3>Armes lourdes</h3>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Arme</th>
-                <th>Dégâts</th>
-                <th>Type</th>
-                <th>Portée</th>
-                <th>Bonus</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Canon cinétique</td>
-                <td>2d6</td>
-                <td>Cinétique</td>
-                <td>Moyenne</td>
-                <td>Zone en croix</td>
-              </tr>
-              <tr>
-                <td>Lance-acide</td>
-                <td>1d8</td>
-                <td>Corrosif</td>
-                <td>Courte</td>
-                <td>Détruit armure après 3 touches</td>
-              </tr>
-              <tr>
-                <td>Fusil EMP</td>
-                <td>1d6</td>
-                <td>EMP</td>
-                <td>Moyenne</td>
-                <td>×2 contre robots</td>
-              </tr>
-              <tr>
-                <td>Sniper</td>
-                <td>1d12 (min 6)</td>
-                <td>Cinétique</td>
-                <td>Très longue</td>
-                <td>1 tour de préparation</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section id="tenues" aria-labelledby="tenues-title">
-        <h2 id="tenues-title">Tenues</h2>
-        <p>1 armure équipable.</p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Tenue</th>
-                <th>Réduction</th>
-                <th>Bonus</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>Combinaison explorateur</td><td>−1</td><td>+1 Réflexes</td></tr>
-              <tr><td>Armure furtive</td><td>−1</td><td>+1 Discrétion</td></tr>
-              <tr><td>Armure standard</td><td>−2</td><td>Aucun</td></tr>
-              <tr><td>Armure énergétique</td><td>0</td><td>Bouclier +5</td></tr>
-              <tr><td>Exo-armure</td><td>−3</td><td>−1 Réflexes</td></tr>
-              <tr><td>Armure anti-EMP</td><td>−2</td><td>Résistance EMP</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
+      
     </div>
   </article>
 </template>

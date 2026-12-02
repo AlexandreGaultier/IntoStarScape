@@ -26,6 +26,12 @@ const router = createRouter({
       meta: { title: 'Personnage' },
     },
     {
+      path: '/arsenal',
+      name: 'arsenal',
+      component: () => import('../views/ArsenalView.vue'),
+      meta: { title: 'Arsenal' },
+    },
+    {
       path: '/combat',
       name: 'combat',
       component: () => import('../views/CombatView.vue'),

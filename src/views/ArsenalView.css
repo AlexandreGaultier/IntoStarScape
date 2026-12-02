@@ -1,0 +1,322 @@
+.arsenal-lead {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--text-muted);
+}
+
+.arsenal-mark {
+  width: 20%;
+}
+
+.arsenal-title {
+  margin: 0 0 var(--space-sm);
+}
+
+.arsenal-main {
+  padding: var(--space-xl) 0 var(--space-2xl);
+}
+
+.arsenal-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: var(--space-lg);
+  position: sticky;
+  top: calc(var(--header-h) + 0.6rem);
+  z-index: 5;
+  padding: 0.45rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: color-mix(in srgb, var(--color-primary) 88%, transparent);
+  backdrop-filter: blur(12px);
+  width: fit-content;
+  max-width: 100%;
+}
+
+.arsenal-jump a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+}
+
+.arsenal-jump a:hover {
+  color: var(--color-primary);
+  background: linear-gradient(120deg, var(--color-secondary), #5eead4);
+}
+
+.arsenal-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+  margin: 0 0 var(--space-md);
+  color: var(--text-muted);
+}
+
+.arsenal-legend p {
+  margin: 0;
+}
+
+.arsenal-legend strong {
+  color: var(--text-heading);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.arsenal-category {
+  scroll-margin-top: 8.5rem;
+}
+
+.arsenal-category > h2 {
+  margin-top: var(--space-xl);
+}
+
+.arsenal-kicker {
+  margin: -0.35rem 0 var(--space-md);
+  color: var(--color-accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.arsenal-example {
+  margin: var(--space-md) 0;
+  padding: var(--space-md) var(--space-lg);
+  border-left: 3px solid var(--armor);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: rgba(251, 191, 36, 0.08);
+  color: var(--text);
+}
+
+.weapon,
+.armor {
+  margin-top: var(--space-md);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: linear-gradient(160deg, rgba(15, 22, 41, 0.92), rgba(7, 11, 20, 0.72));
+  scroll-margin-top: 8.5rem;
+}
+
+.weapon__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+}
+
+.weapon__head h3,
+.armor h3 {
+  margin: 0;
+  color: var(--text-heading);
+}
+
+.weapon__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.weapon__badges li {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--armor);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  background: rgba(251, 191, 36, 0.1);
+  border-radius: 999px;
+  padding: 0.25rem 0.6rem;
+}
+
+.weapon__suites {
+  display: grid;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.weapon__suites[data-count='2'] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.suite__label {
+  margin: 0 0 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.suite__flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.55rem 1.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 9.5rem;
+  max-width: 16rem;
+  padding: 0.7rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background: rgba(7, 11, 20, 0.55);
+}
+
+.step + .step::before {
+  content: '▶';
+  position: absolute;
+  left: -1.15rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.62rem;
+  color: var(--text-muted);
+}
+
+.step[data-kind='move'] {
+  border-color: rgba(45, 212, 191, 0.35);
+}
+
+.step[data-kind='action'] {
+  border-color: rgba(167, 139, 250, 0.4);
+}
+
+.step__kind {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+}
+
+.step[data-kind='action'] .step__kind {
+  color: var(--color-accent);
+}
+
+.step__main {
+  color: var(--text-heading);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.step__note {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+
+.armor-grid {
+  display: grid;
+  gap: var(--space-md);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.armor h3 {
+  margin-bottom: var(--space-md);
+}
+
+.armor__stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.armor__stats div {
+  padding: 0.55rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: rgba(7, 11, 20, 0.5);
+  border: 1px solid var(--color-border);
+}
+
+.armor__stats dt {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.armor__stats dd {
+  margin: 0.15rem 0 0;
+  color: var(--text-heading);
+  font-weight: 700;
+}
+
+.armor__compat {
+  margin: var(--space-md) 0 0;
+  color: var(--text-muted);
+}
+
+.armor__compat span {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+}
+
+#bouclier {
+  scroll-margin-top: 8.5rem;
+}
+
+@media (max-width: 900px) {
+  .arsenal-mark {
+    width: 28%;
+  }
+
+  .weapon__suites[data-count='2'],
+  .armor-grid,
+  .armor__stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .arsenal-jump {
+    border-radius: var(--radius-md);
+    width: 100%;
+  }
+
+  .weapon__suites[data-count='2'],
+  .armor-grid,
+  .armor__stats {
+    grid-template-columns: 1fr;
+  }
+
+  .step {
+    max-width: none;
+    width: 100%;
+  }
+
+  .suite__flow {
+    flex-direction: column;
+    gap: 1.35rem;
+  }
+
+  .step + .step::before {
+    left: 0.85rem;
+    top: -0.95rem;
+    transform: rotate(90deg);
+  }
+}

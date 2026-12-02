@@ -8,6 +8,7 @@ const links = [
   { to: '/', label: 'Accueil' },
   { to: '/systeme', label: 'Système' },
   { to: '/personnage', label: 'Personnage' },
+  { to: '/arsenal', label: 'Arsenal' },
   { to: '/combat', label: 'Combat' },
   { to: '/univers', label: 'Univers' },
 ] as const

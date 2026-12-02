@@ -68,11 +68,11 @@ import heroIllustration from '../assets/images/index_hero_background.jpg'
         <ul class="perso-rules">
           <li>
             <strong>2 armes</strong> au choix (voir la page
-            <RouterLink to="/combat#armes">Combat, section Armes</RouterLink>).
+            <RouterLink to="/arsenal#distance-legere">Arsenal</RouterLink>).
           </li>
           <li>
             <strong>1 tenue</strong> au choix (voir la page
-            <RouterLink to="/combat#tenues">Combat, section Tenues</RouterLink>).
+            <RouterLink to="/arsenal#armures">Arsenal, armures</RouterLink>).
           </li>
         </ul>
 
